@@ -1,0 +1,1276 @@
+project,level,index,metric,score
+Type Challenges,function,1,LLM_as_judge,0.8
+Type Challenges,function,2,LLM_as_judge,0.9178
+Type Challenges,function,3,LLM_as_judge,0.9333
+Type Challenges,function,4,LLM_as_judge,0.7145
+Type Challenges,function,5,LLM_as_judge,0.8441
+Type Challenges,function,6,LLM_as_judge,0.8894
+Type Challenges,function,7,LLM_as_judge,0.8553
+Type Challenges,function,8,LLM_as_judge,0.8741
+Type Challenges,function,9,LLM_as_judge,0.6947
+Type Challenges,function,10,LLM_as_judge,0.6843
+Type Challenges,function,11,LLM_as_judge,0.8436
+Type Challenges,function,12,LLM_as_judge,0.7273
+Type Challenges,function,13,LLM_as_judge,0.9283
+Type Challenges,function,14,LLM_as_judge,0.9294
+Type Challenges,function,15,LLM_as_judge,0.9606
+Type Challenges,function,16,LLM_as_judge,0.7511
+Type Challenges,function,17,LLM_as_judge,0.8023
+Type Challenges,function,18,LLM_as_judge,0.962
+Type Challenges,function,19,LLM_as_judge,0.8111
+Type Challenges,function,20,LLM_as_judge,0.8768
+Type Challenges,module,1,LLM_as_judge,0.8743
+Type Challenges,module,2,LLM_as_judge,0.298
+Type Challenges,module,3,LLM_as_judge,0.6277
+Type Challenges,repo,1,LLM_as_judge,0.3
+Type Challenges,function,1,Semantic Similar,0.7692
+Type Challenges,function,2,Semantic Similar,0.9861
+Type Challenges,function,3,Semantic Similar,0.799
+Type Challenges,function,4,Semantic Similar,0.8635
+Type Challenges,function,5,Semantic Similar,0.6053
+Type Challenges,function,6,Semantic Similar,0.8217
+Type Challenges,function,7,Semantic Similar,0.0443
+Type Challenges,function,8,Semantic Similar,0.2949
+Type Challenges,function,9,Semantic Similar,0.7257
+Type Challenges,function,10,Semantic Similar,0.5524
+Type Challenges,function,11,Semantic Similar,0.3014
+Type Challenges,function,12,Semantic Similar,0.5097
+Type Challenges,function,13,Semantic Similar,0.9504
+Type Challenges,function,14,Semantic Similar,0.9247
+Type Challenges,function,15,Semantic Similar,0.8678
+Type Challenges,function,16,Semantic Similar,0.331
+Type Challenges,function,17,Semantic Similar,0.1163
+Type Challenges,function,18,Semantic Similar,0.6789
+Type Challenges,function,19,Semantic Similar,0.7332
+Type Challenges,function,20,Semantic Similar,0.9243
+Type Challenges,module,1,Semantic Similar,0.7669
+Type Challenges,module,2,Semantic Similar,0.6434
+Type Challenges,module,3,Semantic Similar,0.5697
+Type Challenges,repo,1,Semantic Similar,0.38
+Type Challenges,function,1,METEOR,0.1627
+Type Challenges,function,2,METEOR,0.5117
+Type Challenges,function,3,METEOR,0.5385
+Type Challenges,function,4,METEOR,0.4458
+Type Challenges,function,5,METEOR,0.4037
+Type Challenges,function,6,METEOR,0.4559
+Type Challenges,function,7,METEOR,0.2207
+Type Challenges,function,8,METEOR,0.0187
+Type Challenges,function,9,METEOR,0.5038
+Type Challenges,function,10,METEOR,0.7629
+Type Challenges,function,11,METEOR,0.06
+Type Challenges,function,12,METEOR,0.1208
+Type Challenges,function,13,METEOR,0.0404
+Type Challenges,function,14,METEOR,0.2893
+Type Challenges,function,15,METEOR,0.3419
+Type Challenges,function,16,METEOR,0.492
+Type Challenges,function,17,METEOR,0.4922
+Type Challenges,function,18,METEOR,0.1952
+Type Challenges,function,19,METEOR,0.7316
+Type Challenges,function,20,METEOR,0.4123
+Type Challenges,module,1,METEOR,0.1629
+Type Challenges,module,2,METEOR,0.2004
+Type Challenges,module,3,METEOR,0.3567
+Type Challenges,repo,1,METEOR,0.3
+Type Challenges,function,1,BLEU-4,0.1898
+Type Challenges,function,2,BLEU-4,0.1637
+Type Challenges,function,3,BLEU-4,0.0279
+Type Challenges,function,4,BLEU-4,0.2127
+Type Challenges,function,5,BLEU-4,0.2152
+Type Challenges,function,6,BLEU-4,0.0223
+Type Challenges,function,7,BLEU-4,0.439
+Type Challenges,function,8,BLEU-4,0.2005
+Type Challenges,function,9,BLEU-4,0.1693
+Type Challenges,function,10,BLEU-4,0.0282
+Type Challenges,function,11,BLEU-4,0.1127
+Type Challenges,function,12,BLEU-4,0.0606
+Type Challenges,function,13,BLEU-4,0.0469
+Type Challenges,function,14,BLEU-4,0.1346
+Type Challenges,function,15,BLEU-4,0.5651
+Type Challenges,function,16,BLEU-4,0.0348
+Type Challenges,function,17,BLEU-4,0.207
+Type Challenges,function,18,BLEU-4,0.2249
+Type Challenges,function,19,BLEU-4,0.1291
+Type Challenges,function,20,BLEU-4,0.2156
+Type Challenges,module,1,BLEU-4,0.0009
+Type Challenges,module,2,BLEU-4,0.0001
+Type Challenges,module,3,BLEU-4,0.0589
+Type Challenges,repo,1,BLEU-4,0.04
+Type Challenges,function,1,ROUGE_L,0.779
+Type Challenges,function,2,ROUGE_L,0.4437
+Type Challenges,function,3,ROUGE_L,0.1441
+Type Challenges,function,4,ROUGE_L,0.0471
+Type Challenges,function,5,ROUGE_L,0.2962
+Type Challenges,function,6,ROUGE_L,0.3256
+Type Challenges,function,7,ROUGE_L,0.2839
+Type Challenges,function,8,ROUGE_L,0.5793
+Type Challenges,function,9,ROUGE_L,0.4883
+Type Challenges,function,10,ROUGE_L,0.2366
+Type Challenges,function,11,ROUGE_L,0.3873
+Type Challenges,function,12,ROUGE_L,0.5538
+Type Challenges,function,13,ROUGE_L,0.1187
+Type Challenges,function,14,ROUGE_L,0.575
+Type Challenges,function,15,ROUGE_L,0.1833
+Type Challenges,function,16,ROUGE_L,0.758
+Type Challenges,function,17,ROUGE_L,0.3316
+Type Challenges,function,18,ROUGE_L,0.177
+Type Challenges,function,19,ROUGE_L,0.0638
+Type Challenges,function,20,ROUGE_L,0.0277
+Type Challenges,module,1,ROUGE_L,0.1893
+Type Challenges,module,2,ROUGE_L,0.2503
+Type Challenges,module,3,ROUGE_L,0.0704
+Type Challenges,repo,1,ROUGE_L,0.11
+Zod,function,1,LLM_as_judge,0.9571
+Zod,function,2,LLM_as_judge,0.9157
+Zod,function,3,LLM_as_judge,0.97
+Zod,function,4,LLM_as_judge,0.9139
+Zod,function,5,LLM_as_judge,0.9203
+Zod,function,6,LLM_as_judge,0.9789
+Zod,function,7,LLM_as_judge,0.9379
+Zod,function,8,LLM_as_judge,0.948
+Zod,function,9,LLM_as_judge,0.9498
+Zod,function,10,LLM_as_judge,0.9723
+Zod,function,11,LLM_as_judge,0.9894
+Zod,function,12,LLM_as_judge,0.9728
+Zod,function,13,LLM_as_judge,0.9069
+Zod,function,14,LLM_as_judge,0.9567
+Zod,function,15,LLM_as_judge,0.9677
+Zod,function,16,LLM_as_judge,0.9798
+Zod,function,17,LLM_as_judge,0.915
+Zod,function,18,LLM_as_judge,0.9338
+Zod,function,19,LLM_as_judge,0.9632
+Zod,function,20,LLM_as_judge,0.9508
+Zod,module,1,LLM_as_judge,0.7624
+Zod,module,2,LLM_as_judge,0.7669
+Zod,module,3,LLM_as_judge,0.8107
+Zod,repo,1,LLM_as_judge,0.1
+Zod,function,1,Semantic Similar,0.6158
+Zod,function,2,Semantic Similar,0.9331
+Zod,function,3,Semantic Similar,0.3966
+Zod,function,4,Semantic Similar,0.6837
+Zod,function,5,Semantic Similar,0.742
+Zod,function,6,Semantic Similar,0.2126
+Zod,function,7,Semantic Similar,0.5578
+Zod,function,8,Semantic Similar,0.6637
+Zod,function,9,Semantic Similar,0.3042
+Zod,function,10,Semantic Similar,0.5367
+Zod,function,11,Semantic Similar,0.4319
+Zod,function,12,Semantic Similar,0.6187
+Zod,function,13,Semantic Similar,0.7687
+Zod,function,14,Semantic Similar,0.7385
+Zod,function,15,Semantic Similar,0.8027
+Zod,function,16,Semantic Similar,0.8951
+Zod,function,17,Semantic Similar,0.8215
+Zod,function,18,Semantic Similar,0.775
+Zod,function,19,Semantic Similar,0.315
+Zod,function,20,Semantic Similar,0.9867
+Zod,module,1,Semantic Similar,0.556
+Zod,module,2,Semantic Similar,0.4166
+Zod,module,3,Semantic Similar,0.5574
+Zod,repo,1,Semantic Similar,0.45
+Zod,function,1,METEOR,0.6305
+Zod,function,2,METEOR,0.4644
+Zod,function,3,METEOR,0.2607
+Zod,function,4,METEOR,0.2871
+Zod,function,5,METEOR,0.6569
+Zod,function,6,METEOR,0.5466
+Zod,function,7,METEOR,0.5712
+Zod,function,8,METEOR,0.1449
+Zod,function,9,METEOR,0.1358
+Zod,function,10,METEOR,0.7702
+Zod,function,11,METEOR,0.4946
+Zod,function,12,METEOR,0.1858
+Zod,function,13,METEOR,0.7941
+Zod,function,14,METEOR,0.7389
+Zod,function,15,METEOR,0.4028
+Zod,function,16,METEOR,0.8049
+Zod,function,17,METEOR,0.121
+Zod,function,18,METEOR,0.4228
+Zod,function,19,METEOR,0.5262
+Zod,function,20,METEOR,0.4406
+Zod,module,1,METEOR,0.2213
+Zod,module,2,METEOR,0.0149
+Zod,module,3,METEOR,0.0339
+Zod,repo,1,METEOR,0.14
+Zod,function,1,BLEU-4,0.7831
+Zod,function,2,BLEU-4,0.6379
+Zod,function,3,BLEU-4,0.6124
+Zod,function,4,BLEU-4,0.7374
+Zod,function,5,BLEU-4,0.447
+Zod,function,6,BLEU-4,0.1929
+Zod,function,7,BLEU-4,0.1063
+Zod,function,8,BLEU-4,0.4945
+Zod,function,9,BLEU-4,0.5134
+Zod,function,10,BLEU-4,0.3878
+Zod,function,11,BLEU-4,0.239
+Zod,function,12,BLEU-4,0.2102
+Zod,function,13,BLEU-4,0.1186
+Zod,function,14,BLEU-4,0.3982
+Zod,function,15,BLEU-4,0.056
+Zod,function,16,BLEU-4,0.213
+Zod,function,17,BLEU-4,0.1959
+Zod,function,18,BLEU-4,0.6519
+Zod,function,19,BLEU-4,0.2955
+Zod,function,20,BLEU-4,0.1092
+Zod,module,1,BLEU-4,0.0178
+Zod,module,2,BLEU-4,0.0706
+Zod,module,3,BLEU-4,0.0016
+Zod,repo,1,BLEU-4,0.03
+Zod,function,1,ROUGE_L,0.1513
+Zod,function,2,ROUGE_L,0.3629
+Zod,function,3,ROUGE_L,0.4329
+Zod,function,4,ROUGE_L,0.9022
+Zod,function,5,ROUGE_L,0.9452
+Zod,function,6,ROUGE_L,0.4579
+Zod,function,7,ROUGE_L,0.8513
+Zod,function,8,ROUGE_L,0.8172
+Zod,function,9,ROUGE_L,0.3391
+Zod,function,10,ROUGE_L,0.5657
+Zod,function,11,ROUGE_L,0.7504
+Zod,function,12,ROUGE_L,0.8826
+Zod,function,13,ROUGE_L,0.9177
+Zod,function,14,ROUGE_L,0.866
+Zod,function,15,ROUGE_L,0.5702
+Zod,function,16,ROUGE_L,0.7964
+Zod,function,17,ROUGE_L,0.5231
+Zod,function,18,ROUGE_L,0.8269
+Zod,function,19,ROUGE_L,0.6941
+Zod,function,20,ROUGE_L,0.5466
+Zod,module,1,ROUGE_L,0.0267
+Zod,module,2,ROUGE_L,0.379
+Zod,module,3,ROUGE_L,0.0443
+Zod,repo,1,ROUGE_L,0.12
+Nano ID,function,1,LLM_as_judge,0.9211
+Nano ID,function,2,LLM_as_judge,0.748
+Nano ID,function,3,LLM_as_judge,0.7878
+Nano ID,function,4,LLM_as_judge,0.6869
+Nano ID,function,5,LLM_as_judge,0.777
+Nano ID,function,6,LLM_as_judge,0.9785
+Nano ID,function,7,LLM_as_judge,0.9556
+Nano ID,function,8,LLM_as_judge,0.958
+Nano ID,function,9,LLM_as_judge,0.7023
+Nano ID,function,10,LLM_as_judge,0.7252
+Nano ID,function,11,LLM_as_judge,0.9792
+Nano ID,function,12,LLM_as_judge,0.8326
+Nano ID,function,13,LLM_as_judge,0.8124
+Nano ID,function,14,LLM_as_judge,0.4198
+Nano ID,function,15,LLM_as_judge,0.9111
+Nano ID,function,16,LLM_as_judge,0.9027
+Nano ID,function,17,LLM_as_judge,0.9319
+Nano ID,function,18,LLM_as_judge,0.9019
+Nano ID,function,19,LLM_as_judge,0.9783
+Nano ID,function,20,LLM_as_judge,0.6896
+Nano ID,module,1,LLM_as_judge,0.8276
+Nano ID,module,2,LLM_as_judge,0.8469
+Nano ID,module,3,LLM_as_judge,0.6354
+Nano ID,repo,1,LLM_as_judge,0.36
+Nano ID,function,1,Semantic Similar,0.3768
+Nano ID,function,2,Semantic Similar,0.8777
+Nano ID,function,3,Semantic Similar,0.7202
+Nano ID,function,4,Semantic Similar,0.9747
+Nano ID,function,5,Semantic Similar,0.7739
+Nano ID,function,6,Semantic Similar,0.8776
+Nano ID,function,7,Semantic Similar,0.8046
+Nano ID,function,8,Semantic Similar,0.9895
+Nano ID,function,9,Semantic Similar,0.7664
+Nano ID,function,10,Semantic Similar,0.7978
+Nano ID,function,11,Semantic Similar,0.9619
+Nano ID,function,12,Semantic Similar,0.9935
+Nano ID,function,13,Semantic Similar,0.6701
+Nano ID,function,14,Semantic Similar,0.7511
+Nano ID,function,15,Semantic Similar,0.2169
+Nano ID,function,16,Semantic Similar,0.96
+Nano ID,function,17,Semantic Similar,0.8384
+Nano ID,function,18,Semantic Similar,0.9138
+Nano ID,function,19,Semantic Similar,0.964
+Nano ID,function,20,Semantic Similar,0.9712
+Nano ID,module,1,Semantic Similar,0.624
+Nano ID,module,2,Semantic Similar,0.8235
+Nano ID,module,3,Semantic Similar,0.7426
+Nano ID,repo,1,Semantic Similar,0.56
+Nano ID,function,1,METEOR,0.4871
+Nano ID,function,2,METEOR,0.4141
+Nano ID,function,3,METEOR,0.4736
+Nano ID,function,4,METEOR,0.0995
+Nano ID,function,5,METEOR,0.5692
+Nano ID,function,6,METEOR,0.3616
+Nano ID,function,7,METEOR,0.4723
+Nano ID,function,8,METEOR,0.1669
+Nano ID,function,9,METEOR,0.5864
+Nano ID,function,10,METEOR,0.4672
+Nano ID,function,11,METEOR,0.412
+Nano ID,function,12,METEOR,0.1739
+Nano ID,function,13,METEOR,0.3321
+Nano ID,function,14,METEOR,0.1161
+Nano ID,function,15,METEOR,0.1229
+Nano ID,function,16,METEOR,0.5196
+Nano ID,function,17,METEOR,0.1485
+Nano ID,function,18,METEOR,0.4609
+Nano ID,function,19,METEOR,0.4227
+Nano ID,function,20,METEOR,0.5935
+Nano ID,module,1,METEOR,0.5633
+Nano ID,module,2,METEOR,0.0287
+Nano ID,module,3,METEOR,0.218
+Nano ID,repo,1,METEOR,0.06
+Nano ID,function,1,BLEU-4,0.187
+Nano ID,function,2,BLEU-4,0.4056
+Nano ID,function,3,BLEU-4,0.0058
+Nano ID,function,4,BLEU-4,0.1117
+Nano ID,function,5,BLEU-4,0.0134
+Nano ID,function,6,BLEU-4,0.1187
+Nano ID,function,7,BLEU-4,0.3286
+Nano ID,function,8,BLEU-4,0.3879
+Nano ID,function,9,BLEU-4,0.019
+Nano ID,function,10,BLEU-4,0.0108
+Nano ID,function,11,BLEU-4,0.1701
+Nano ID,function,12,BLEU-4,0.0474
+Nano ID,function,13,BLEU-4,0.1711
+Nano ID,function,14,BLEU-4,0.1474
+Nano ID,function,15,BLEU-4,0.082
+Nano ID,function,16,BLEU-4,0.1072
+Nano ID,function,17,BLEU-4,0.0281
+Nano ID,function,18,BLEU-4,0.1736
+Nano ID,function,19,BLEU-4,0.033
+Nano ID,function,20,BLEU-4,0.0516
+Nano ID,module,1,BLEU-4,0.0002
+Nano ID,module,2,BLEU-4,0.0004
+Nano ID,module,3,BLEU-4,0.0293
+Nano ID,repo,1,BLEU-4,0.01
+Nano ID,function,1,ROUGE_L,0.4895
+Nano ID,function,2,ROUGE_L,0.0423
+Nano ID,function,3,ROUGE_L,0.2613
+Nano ID,function,4,ROUGE_L,0.8078
+Nano ID,function,5,ROUGE_L,0.3339
+Nano ID,function,6,ROUGE_L,0.1472
+Nano ID,function,7,ROUGE_L,0.3093
+Nano ID,function,8,ROUGE_L,0.1111
+Nano ID,function,9,ROUGE_L,0.4133
+Nano ID,function,10,ROUGE_L,0.3062
+Nano ID,function,11,ROUGE_L,0.2414
+Nano ID,function,12,ROUGE_L,0.2699
+Nano ID,function,13,ROUGE_L,0.2663
+Nano ID,function,14,ROUGE_L,0.0952
+Nano ID,function,15,ROUGE_L,0.2998
+Nano ID,function,16,ROUGE_L,0.2865
+Nano ID,function,17,ROUGE_L,0.0618
+Nano ID,function,18,ROUGE_L,0.382
+Nano ID,function,19,ROUGE_L,0.1671
+Nano ID,function,20,ROUGE_L,0.3081
+Nano ID,module,1,ROUGE_L,0.2532
+Nano ID,module,2,ROUGE_L,0.1819
+Nano ID,module,3,ROUGE_L,0.1049
+Nano ID,repo,1,ROUGE_L,0.06
+MobX,function,1,LLM_as_judge,0.9589
+MobX,function,2,LLM_as_judge,0.2553
+MobX,function,3,LLM_as_judge,0.9499
+MobX,function,4,LLM_as_judge,0.8955
+MobX,function,5,LLM_as_judge,0.7319
+MobX,function,6,LLM_as_judge,0.8003
+MobX,function,7,LLM_as_judge,0.8031
+MobX,function,8,LLM_as_judge,0.8394
+MobX,function,9,LLM_as_judge,0.797
+MobX,function,10,LLM_as_judge,0.8816
+MobX,function,11,LLM_as_judge,0.8754
+MobX,function,12,LLM_as_judge,0.9719
+MobX,function,13,LLM_as_judge,0.9039
+MobX,function,14,LLM_as_judge,0.9474
+MobX,function,15,LLM_as_judge,0.8979
+MobX,function,16,LLM_as_judge,0.9575
+MobX,function,17,LLM_as_judge,0.7181
+MobX,function,18,LLM_as_judge,0.8278
+MobX,function,19,LLM_as_judge,0.7194
+MobX,function,20,LLM_as_judge,0.4677
+MobX,module,1,LLM_as_judge,0.9184
+MobX,module,2,LLM_as_judge,0.3609
+MobX,module,3,LLM_as_judge,0.9707
+MobX,repo,1,LLM_as_judge,0.55
+MobX,function,1,Semantic Similar,0.5026
+MobX,function,2,Semantic Similar,0.9351
+MobX,function,3,Semantic Similar,0.2235
+MobX,function,4,Semantic Similar,0.7489
+MobX,function,5,Semantic Similar,0.8627
+MobX,function,6,Semantic Similar,0.8744
+MobX,function,7,Semantic Similar,0.8377
+MobX,function,8,Semantic Similar,0.662
+MobX,function,9,Semantic Similar,0.8791
+MobX,function,10,Semantic Similar,0.6283
+MobX,function,11,Semantic Similar,0.7833
+MobX,function,12,Semantic Similar,0.8685
+MobX,function,13,Semantic Similar,0.57
+MobX,function,14,Semantic Similar,0.9212
+MobX,function,15,Semantic Similar,0.9615
+MobX,function,16,Semantic Similar,0.9318
+MobX,function,17,Semantic Similar,0.8832
+MobX,function,18,Semantic Similar,0.507
+MobX,function,19,Semantic Similar,0.689
+MobX,function,20,Semantic Similar,0.7302
+MobX,module,1,Semantic Similar,0.661
+MobX,module,2,Semantic Similar,0.6155
+MobX,module,3,Semantic Similar,0.3734
+MobX,repo,1,Semantic Similar,0.65
+MobX,function,1,METEOR,0.5229
+MobX,function,2,METEOR,0.8074
+MobX,function,3,METEOR,0.6068
+MobX,function,4,METEOR,0.4851
+MobX,function,5,METEOR,0.162
+MobX,function,6,METEOR,0.4159
+MobX,function,7,METEOR,0.6723
+MobX,function,8,METEOR,0.1041
+MobX,function,9,METEOR,0.0558
+MobX,function,10,METEOR,0.2353
+MobX,function,11,METEOR,0.7399
+MobX,function,12,METEOR,0.0628
+MobX,function,13,METEOR,0.2745
+MobX,function,14,METEOR,0.1966
+MobX,function,15,METEOR,0.4001
+MobX,function,16,METEOR,0.4141
+MobX,function,17,METEOR,0.7961
+MobX,function,18,METEOR,0.1481
+MobX,function,19,METEOR,0.1751
+MobX,function,20,METEOR,0.3251
+MobX,module,1,METEOR,0.1331
+MobX,module,2,METEOR,0.2085
+MobX,module,3,METEOR,0.2284
+MobX,repo,1,METEOR,0.25
+MobX,function,1,BLEU-4,0.6073
+MobX,function,2,BLEU-4,0.2185
+MobX,function,3,BLEU-4,0.1874
+MobX,function,4,BLEU-4,0.4901
+MobX,function,5,BLEU-4,0.5098
+MobX,function,6,BLEU-4,0.0436
+MobX,function,7,BLEU-4,0.0976
+MobX,function,8,BLEU-4,0.3421
+MobX,function,9,BLEU-4,0.6202
+MobX,function,10,BLEU-4,0.241
+MobX,function,11,BLEU-4,0.196
+MobX,function,12,BLEU-4,0.4722
+MobX,function,13,BLEU-4,0.5539
+MobX,function,14,BLEU-4,0.5575
+MobX,function,15,BLEU-4,0.5358
+MobX,function,16,BLEU-4,0.4591
+MobX,function,17,BLEU-4,0.4751
+MobX,function,18,BLEU-4,0.0716
+MobX,function,19,BLEU-4,0.5232
+MobX,function,20,BLEU-4,0.3981
+MobX,module,1,BLEU-4,0.038
+MobX,module,2,BLEU-4,0.1254
+MobX,module,3,BLEU-4,0.1966
+MobX,repo,1,BLEU-4,0.05
+MobX,function,1,ROUGE_L,0.1544
+MobX,function,2,ROUGE_L,0.2915
+MobX,function,3,ROUGE_L,0.3846
+MobX,function,4,ROUGE_L,0.1007
+MobX,function,5,ROUGE_L,0.2273
+MobX,function,6,ROUGE_L,0.1131
+MobX,function,7,ROUGE_L,0.3182
+MobX,function,8,ROUGE_L,0.6481
+MobX,function,9,ROUGE_L,0.4121
+MobX,function,10,ROUGE_L,0.2913
+MobX,function,11,ROUGE_L,0.4444
+MobX,function,12,ROUGE_L,0.1302
+MobX,function,13,ROUGE_L,0.3722
+MobX,function,14,ROUGE_L,0.3439
+MobX,function,15,ROUGE_L,0.0304
+MobX,function,16,ROUGE_L,0.4685
+MobX,function,17,ROUGE_L,0.3951
+MobX,function,18,ROUGE_L,0.1406
+MobX,function,19,ROUGE_L,0.0321
+MobX,function,20,ROUGE_L,0.3013
+MobX,module,1,ROUGE_L,0.2384
+MobX,module,2,ROUGE_L,0.1196
+MobX,module,3,ROUGE_L,0.1521
+MobX,repo,1,ROUGE_L,0.11
+VSCodeVim,function,1,LLM_as_judge,0.7289
+VSCodeVim,function,2,LLM_as_judge,0.7016
+VSCodeVim,function,3,LLM_as_judge,0.8375
+VSCodeVim,function,4,LLM_as_judge,0.994
+VSCodeVim,function,5,LLM_as_judge,0.1079
+VSCodeVim,function,6,LLM_as_judge,0.9586
+VSCodeVim,function,7,LLM_as_judge,0.8493
+VSCodeVim,function,8,LLM_as_judge,0.9458
+VSCodeVim,function,9,LLM_as_judge,0.9898
+VSCodeVim,function,10,LLM_as_judge,0.9486
+VSCodeVim,function,11,LLM_as_judge,0.9241
+VSCodeVim,function,12,LLM_as_judge,0.9795
+VSCodeVim,function,13,LLM_as_judge,0.9058
+VSCodeVim,function,14,LLM_as_judge,0.9911
+VSCodeVim,function,15,LLM_as_judge,0.6827
+VSCodeVim,function,16,LLM_as_judge,0.9098
+VSCodeVim,function,17,LLM_as_judge,0.8115
+VSCodeVim,function,18,LLM_as_judge,0.8784
+VSCodeVim,function,19,LLM_as_judge,0.9841
+VSCodeVim,function,20,LLM_as_judge,0.871
+VSCodeVim,module,1,LLM_as_judge,0.2455
+VSCodeVim,module,2,LLM_as_judge,0.2415
+VSCodeVim,module,3,LLM_as_judge,0.953
+VSCodeVim,repo,1,LLM_as_judge,0.55
+VSCodeVim,function,1,Semantic Similar,0.8233
+VSCodeVim,function,2,Semantic Similar,0.4203
+VSCodeVim,function,3,Semantic Similar,0.7167
+VSCodeVim,function,4,Semantic Similar,0.7836
+VSCodeVim,function,5,Semantic Similar,0.6874
+VSCodeVim,function,6,Semantic Similar,0.7937
+VSCodeVim,function,7,Semantic Similar,0.623
+VSCodeVim,function,8,Semantic Similar,0.7792
+VSCodeVim,function,9,Semantic Similar,0.8218
+VSCodeVim,function,10,Semantic Similar,0.2452
+VSCodeVim,function,11,Semantic Similar,0.6303
+VSCodeVim,function,12,Semantic Similar,0.3056
+VSCodeVim,function,13,Semantic Similar,0.7104
+VSCodeVim,function,14,Semantic Similar,0.69
+VSCodeVim,function,15,Semantic Similar,0.4636
+VSCodeVim,function,16,Semantic Similar,0.796
+VSCodeVim,function,17,Semantic Similar,0.7287
+VSCodeVim,function,18,Semantic Similar,0.6918
+VSCodeVim,function,19,Semantic Similar,0.3297
+VSCodeVim,function,20,Semantic Similar,0.5595
+VSCodeVim,module,1,Semantic Similar,0.6186
+VSCodeVim,module,2,Semantic Similar,0.9183
+VSCodeVim,module,3,Semantic Similar,0.3831
+VSCodeVim,repo,1,Semantic Similar,0.48
+VSCodeVim,function,1,METEOR,0.1479
+VSCodeVim,function,2,METEOR,0.0139
+VSCodeVim,function,3,METEOR,0.1677
+VSCodeVim,function,4,METEOR,0.0091
+VSCodeVim,function,5,METEOR,0.0408
+VSCodeVim,function,6,METEOR,0.2223
+VSCodeVim,function,7,METEOR,0.1342
+VSCodeVim,function,8,METEOR,0.3604
+VSCodeVim,function,9,METEOR,0.4858
+VSCodeVim,function,10,METEOR,0.0713
+VSCodeVim,function,11,METEOR,0.3727
+VSCodeVim,function,12,METEOR,0.274
+VSCodeVim,function,13,METEOR,0.031
+VSCodeVim,function,14,METEOR,0.1127
+VSCodeVim,function,15,METEOR,0.6979
+VSCodeVim,function,16,METEOR,0.199
+VSCodeVim,function,17,METEOR,0.4041
+VSCodeVim,function,18,METEOR,0.4443
+VSCodeVim,function,19,METEOR,0.4866
+VSCodeVim,function,20,METEOR,0.3243
+VSCodeVim,module,1,METEOR,0.1527
+VSCodeVim,module,2,METEOR,0.0818
+VSCodeVim,module,3,METEOR,0.1555
+VSCodeVim,repo,1,METEOR,0.14
+VSCodeVim,function,1,BLEU-4,0.1606
+VSCodeVim,function,2,BLEU-4,0.3535
+VSCodeVim,function,3,BLEU-4,0.0602
+VSCodeVim,function,4,BLEU-4,0.4502
+VSCodeVim,function,5,BLEU-4,0.1635
+VSCodeVim,function,6,BLEU-4,0.3552
+VSCodeVim,function,7,BLEU-4,0.3894
+VSCodeVim,function,8,BLEU-4,0.3497
+VSCodeVim,function,9,BLEU-4,0.1485
+VSCodeVim,function,10,BLEU-4,0.1005
+VSCodeVim,function,11,BLEU-4,0.118
+VSCodeVim,function,12,BLEU-4,0.3891
+VSCodeVim,function,13,BLEU-4,0.1335
+VSCodeVim,function,14,BLEU-4,0.1179
+VSCodeVim,function,15,BLEU-4,0.3462
+VSCodeVim,function,16,BLEU-4,0.0484
+VSCodeVim,function,17,BLEU-4,0.6033
+VSCodeVim,function,18,BLEU-4,0.3183
+VSCodeVim,function,19,BLEU-4,0.3387
+VSCodeVim,function,20,BLEU-4,0.2552
+VSCodeVim,module,1,BLEU-4,0.0049
+VSCodeVim,module,2,BLEU-4,0.0382
+VSCodeVim,module,3,BLEU-4,0.0169
+VSCodeVim,repo,1,BLEU-4,0.03
+VSCodeVim,function,1,ROUGE_L,0.4191
+VSCodeVim,function,2,ROUGE_L,0.4307
+VSCodeVim,function,3,ROUGE_L,0.1204
+VSCodeVim,function,4,ROUGE_L,0.5117
+VSCodeVim,function,5,ROUGE_L,0.2413
+VSCodeVim,function,6,ROUGE_L,0.0892
+VSCodeVim,function,7,ROUGE_L,0.493
+VSCodeVim,function,8,ROUGE_L,0.4732
+VSCodeVim,function,9,ROUGE_L,0.3733
+VSCodeVim,function,10,ROUGE_L,0.3977
+VSCodeVim,function,11,ROUGE_L,0.392
+VSCodeVim,function,12,ROUGE_L,0.4933
+VSCodeVim,function,13,ROUGE_L,0.4783
+VSCodeVim,function,14,ROUGE_L,0.3763
+VSCodeVim,function,15,ROUGE_L,0.4841
+VSCodeVim,function,16,ROUGE_L,0.4228
+VSCodeVim,function,17,ROUGE_L,0.2586
+VSCodeVim,function,18,ROUGE_L,0.3314
+VSCodeVim,function,19,ROUGE_L,0.5597
+VSCodeVim,function,20,ROUGE_L,0.4538
+VSCodeVim,module,1,ROUGE_L,0.1658
+VSCodeVim,module,2,ROUGE_L,0.2419
+VSCodeVim,module,3,ROUGE_L,0.1023
+VSCodeVim,repo,1,ROUGE_L,0.13
+Editor.js,function,1,LLM_as_judge,0.7164
+Editor.js,function,2,LLM_as_judge,0.9832
+Editor.js,function,3,LLM_as_judge,0.9602
+Editor.js,function,4,LLM_as_judge,0.9106
+Editor.js,function,5,LLM_as_judge,0.8644
+Editor.js,function,6,LLM_as_judge,0.7657
+Editor.js,function,7,LLM_as_judge,0.919
+Editor.js,function,8,LLM_as_judge,0.715
+Editor.js,function,9,LLM_as_judge,0.6939
+Editor.js,function,10,LLM_as_judge,0.8778
+Editor.js,function,11,LLM_as_judge,0.7735
+Editor.js,function,12,LLM_as_judge,0.8933
+Editor.js,function,13,LLM_as_judge,0.9871
+Editor.js,function,14,LLM_as_judge,0.8322
+Editor.js,function,15,LLM_as_judge,0.6968
+Editor.js,function,16,LLM_as_judge,0.7405
+Editor.js,function,17,LLM_as_judge,0.8584
+Editor.js,function,18,LLM_as_judge,0.8363
+Editor.js,function,19,LLM_as_judge,0.9992
+Editor.js,function,20,LLM_as_judge,0.9767
+Editor.js,module,1,LLM_as_judge,0.6251
+Editor.js,module,2,LLM_as_judge,0.5549
+Editor.js,repo,1,LLM_as_judge,0.55
+Editor.js,function,1,Semantic Similar,0.68
+Editor.js,function,2,Semantic Similar,0.7243
+Editor.js,function,3,Semantic Similar,0.7287
+Editor.js,function,4,Semantic Similar,0.9189
+Editor.js,function,5,Semantic Similar,0.931
+Editor.js,function,6,Semantic Similar,0.8427
+Editor.js,function,7,Semantic Similar,0.7746
+Editor.js,function,8,Semantic Similar,0.7566
+Editor.js,function,9,Semantic Similar,0.7267
+Editor.js,function,10,Semantic Similar,0.8212
+Editor.js,function,11,Semantic Similar,0.958
+Editor.js,function,12,Semantic Similar,0.7966
+Editor.js,function,13,Semantic Similar,0.8176
+Editor.js,function,14,Semantic Similar,0.8453
+Editor.js,function,15,Semantic Similar,0.8705
+Editor.js,function,16,Semantic Similar,0.6077
+Editor.js,function,17,Semantic Similar,0.8413
+Editor.js,function,18,Semantic Similar,0.8872
+Editor.js,function,19,Semantic Similar,0.7171
+Editor.js,function,20,Semantic Similar,0.9538
+Editor.js,module,1,Semantic Similar,0.5354
+Editor.js,module,2,Semantic Similar,0.7446
+Editor.js,repo,1,Semantic Similar,0.59
+Editor.js,function,1,METEOR,0.7518
+Editor.js,function,2,METEOR,0.8754
+Editor.js,function,3,METEOR,0.9584
+Editor.js,function,4,METEOR,0.8979
+Editor.js,function,5,METEOR,0.7838
+Editor.js,function,6,METEOR,0.8205
+Editor.js,function,7,METEOR,0.8771
+Editor.js,function,8,METEOR,0.9167
+Editor.js,function,9,METEOR,0.7573
+Editor.js,function,10,METEOR,0.7503
+Editor.js,function,11,METEOR,0.8656
+Editor.js,function,12,METEOR,0.6891
+Editor.js,function,13,METEOR,0.6981
+Editor.js,function,14,METEOR,0.9374
+Editor.js,function,15,METEOR,0.8147
+Editor.js,function,16,METEOR,0.9312
+Editor.js,function,17,METEOR,0.9791
+Editor.js,function,18,METEOR,0.9478
+Editor.js,function,19,METEOR,0.8032
+Editor.js,function,20,METEOR,0.9446
+Editor.js,module,1,METEOR,0.4292
+Editor.js,module,2,METEOR,0.8708
+Editor.js,repo,1,METEOR,0.55
+Editor.js,function,1,BLEU-4,0.1191
+Editor.js,function,2,BLEU-4,0.2029
+Editor.js,function,3,BLEU-4,0.0633
+Editor.js,function,4,BLEU-4,0.0438
+Editor.js,function,5,BLEU-4,0.0342
+Editor.js,function,6,BLEU-4,0.051
+Editor.js,function,7,BLEU-4,0.2097
+Editor.js,function,8,BLEU-4,0.0809
+Editor.js,function,9,BLEU-4,0.0745
+Editor.js,function,10,BLEU-4,0.1015
+Editor.js,function,11,BLEU-4,0.1698
+Editor.js,function,12,BLEU-4,0.1758
+Editor.js,function,13,BLEU-4,0.0658
+Editor.js,function,14,BLEU-4,0.1857
+Editor.js,function,15,BLEU-4,0.1024
+Editor.js,function,16,BLEU-4,0.0302
+Editor.js,function,17,BLEU-4,0.0731
+Editor.js,function,18,BLEU-4,0.0822
+Editor.js,function,19,BLEU-4,0.0608
+Editor.js,function,20,BLEU-4,0.0734
+Editor.js,module,1,BLEU-4,0.0071
+Editor.js,module,2,BLEU-4,0.0329
+Editor.js,repo,1,BLEU-4,0.02
+Editor.js,function,1,ROUGE_L,0.1849
+Editor.js,function,2,ROUGE_L,0.2855
+Editor.js,function,3,ROUGE_L,0.3045
+Editor.js,function,4,ROUGE_L,0.531
+Editor.js,function,5,ROUGE_L,0.5077
+Editor.js,function,6,ROUGE_L,0.1541
+Editor.js,function,7,ROUGE_L,0.109
+Editor.js,function,8,ROUGE_L,0.7255
+Editor.js,function,9,ROUGE_L,0.7394
+Editor.js,function,10,ROUGE_L,0.2441
+Editor.js,function,11,ROUGE_L,0.6167
+Editor.js,function,12,ROUGE_L,0.8065
+Editor.js,function,13,ROUGE_L,0.6295
+Editor.js,function,14,ROUGE_L,0.0581
+Editor.js,function,15,ROUGE_L,0.1509
+Editor.js,function,16,ROUGE_L,0.512
+Editor.js,function,17,ROUGE_L,0.3292
+Editor.js,function,18,ROUGE_L,0.3173
+Editor.js,function,19,ROUGE_L,0.5939
+Editor.js,function,20,ROUGE_L,0.2003
+Editor.js,module,1,ROUGE_L,0.2222
+Editor.js,module,2,ROUGE_L,0.2578
+Editor.js,repo,1,ROUGE_L,0.11
+NestJS,function,1,LLM_as_judge,0.9124
+NestJS,function,2,LLM_as_judge,0.8536
+NestJS,function,3,LLM_as_judge,0.8631
+NestJS,function,4,LLM_as_judge,0.888
+NestJS,function,5,LLM_as_judge,0.8299
+NestJS,function,6,LLM_as_judge,0.882
+NestJS,function,7,LLM_as_judge,0.8544
+NestJS,function,8,LLM_as_judge,0.8474
+NestJS,function,9,LLM_as_judge,0.9553
+NestJS,function,10,LLM_as_judge,0.9301
+NestJS,function,11,LLM_as_judge,0.998
+NestJS,function,12,LLM_as_judge,0.9121
+NestJS,function,13,LLM_as_judge,0.885
+NestJS,function,14,LLM_as_judge,0.8559
+NestJS,function,15,LLM_as_judge,0.8322
+NestJS,function,16,LLM_as_judge,0.9967
+NestJS,function,17,LLM_as_judge,0.8175
+NestJS,function,18,LLM_as_judge,0.9361
+NestJS,function,19,LLM_as_judge,0.8318
+NestJS,function,20,LLM_as_judge,0.9186
+NestJS,module,1,LLM_as_judge,0.4267
+NestJS,module,2,LLM_as_judge,0.8133
+NestJS,repo,1,LLM_as_judge,0.55
+NestJS,function,1,Semantic Similar,0.8783
+NestJS,function,2,Semantic Similar,0.7701
+NestJS,function,3,Semantic Similar,0.8752
+NestJS,function,4,Semantic Similar,0.6702
+NestJS,function,5,Semantic Similar,0.7116
+NestJS,function,6,Semantic Similar,0.7628
+NestJS,function,7,Semantic Similar,0.6874
+NestJS,function,8,Semantic Similar,0.9171
+NestJS,function,9,Semantic Similar,0.9282
+NestJS,function,10,Semantic Similar,0.5891
+NestJS,function,11,Semantic Similar,0.7082
+NestJS,function,12,Semantic Similar,0.9171
+NestJS,function,13,Semantic Similar,0.9153
+NestJS,function,14,Semantic Similar,0.7468
+NestJS,function,15,Semantic Similar,0.6183
+NestJS,function,16,Semantic Similar,0.744
+NestJS,function,17,Semantic Similar,0.7862
+NestJS,function,18,Semantic Similar,0.8693
+NestJS,function,19,Semantic Similar,0.9428
+NestJS,function,20,Semantic Similar,0.7621
+NestJS,module,1,Semantic Similar,0.6145
+NestJS,module,2,Semantic Similar,0.8055
+NestJS,repo,1,Semantic Similar,0.46
+NestJS,function,1,METEOR,0.5559
+NestJS,function,2,METEOR,0.8701
+NestJS,function,3,METEOR,0.5421
+NestJS,function,4,METEOR,0.4957
+NestJS,function,5,METEOR,0.841
+NestJS,function,6,METEOR,0.1491
+NestJS,function,7,METEOR,0.7724
+NestJS,function,8,METEOR,0.8563
+NestJS,function,9,METEOR,0.4139
+NestJS,function,10,METEOR,0.9305
+NestJS,function,11,METEOR,0.8613
+NestJS,function,12,METEOR,0.7689
+NestJS,function,13,METEOR,0.6676
+NestJS,function,14,METEOR,0.8437
+NestJS,function,15,METEOR,0.4374
+NestJS,function,16,METEOR,0.7861
+NestJS,function,17,METEOR,0.6266
+NestJS,function,18,METEOR,0.8508
+NestJS,function,19,METEOR,0.9387
+NestJS,function,20,METEOR,0.7919
+NestJS,module,1,METEOR,0.5539
+NestJS,module,2,METEOR,0.3461
+NestJS,repo,1,METEOR,0.65
+NestJS,function,1,BLEU-4,0.4193
+NestJS,function,2,BLEU-4,0.012
+NestJS,function,3,BLEU-4,0.4386
+NestJS,function,4,BLEU-4,0.0743
+NestJS,function,5,BLEU-4,0.0284
+NestJS,function,6,BLEU-4,0.4064
+NestJS,function,7,BLEU-4,0.7128
+NestJS,function,8,BLEU-4,0.041
+NestJS,function,9,BLEU-4,0.4741
+NestJS,function,10,BLEU-4,0.3916
+NestJS,function,11,BLEU-4,0.2244
+NestJS,function,12,BLEU-4,0.1593
+NestJS,function,13,BLEU-4,0.2838
+NestJS,function,14,BLEU-4,0.2362
+NestJS,function,15,BLEU-4,0.7348
+NestJS,function,16,BLEU-4,0.0275
+NestJS,function,17,BLEU-4,0.008
+NestJS,function,18,BLEU-4,0.4687
+NestJS,function,19,BLEU-4,0.486
+NestJS,function,20,BLEU-4,0.1727
+NestJS,module,1,BLEU-4,0.1994
+NestJS,module,2,BLEU-4,0.0006
+NestJS,repo,1,BLEU-4,0.1
+NestJS,function,1,ROUGE_L,0.9289
+NestJS,function,2,ROUGE_L,0.9422
+NestJS,function,3,ROUGE_L,0.9683
+NestJS,function,4,ROUGE_L,0.7424
+NestJS,function,5,ROUGE_L,0.7989
+NestJS,function,6,ROUGE_L,0.8038
+NestJS,function,7,ROUGE_L,0.8547
+NestJS,function,8,ROUGE_L,0.7214
+NestJS,function,9,ROUGE_L,0.7648
+NestJS,function,10,ROUGE_L,0.8181
+NestJS,function,11,ROUGE_L,0.8112
+NestJS,function,12,ROUGE_L,0.9364
+NestJS,function,13,ROUGE_L,0.923
+NestJS,function,14,ROUGE_L,0.8981
+NestJS,function,15,ROUGE_L,0.9138
+NestJS,function,16,ROUGE_L,0.9226
+NestJS,function,17,ROUGE_L,0.7463
+NestJS,function,18,ROUGE_L,0.7514
+NestJS,function,19,ROUGE_L,0.9453
+NestJS,function,20,ROUGE_L,0.8084
+NestJS,module,1,ROUGE_L,0.1808
+NestJS,module,2,ROUGE_L,0.1992
+NestJS,repo,1,ROUGE_L,0.13
+Storybook,function,1,LLM_as_judge,0.9574
+Storybook,function,2,LLM_as_judge,0.6654
+Storybook,function,3,LLM_as_judge,0.8396
+Storybook,function,4,LLM_as_judge,0.6585
+Storybook,function,5,LLM_as_judge,0.9635
+Storybook,function,6,LLM_as_judge,0.7818
+Storybook,function,7,LLM_as_judge,0.7936
+Storybook,function,8,LLM_as_judge,0.0887
+Storybook,function,9,LLM_as_judge,0.9496
+Storybook,function,10,LLM_as_judge,0.7298
+Storybook,function,11,LLM_as_judge,0.8488
+Storybook,function,12,LLM_as_judge,0.878
+Storybook,function,13,LLM_as_judge,0.7586
+Storybook,function,14,LLM_as_judge,0.8835
+Storybook,function,15,LLM_as_judge,0.9587
+Storybook,function,16,LLM_as_judge,0.9613
+Storybook,function,17,LLM_as_judge,0.9643
+Storybook,function,18,LLM_as_judge,0.937
+Storybook,function,19,LLM_as_judge,0.9608
+Storybook,function,20,LLM_as_judge,0.8211
+Storybook,module,1,LLM_as_judge,0.6942
+Storybook,module,2,LLM_as_judge,0.5858
+Storybook,repo,1,LLM_as_judge,0.75
+Storybook,function,1,Semantic Similar,0.5116
+Storybook,function,2,Semantic Similar,0.5595
+Storybook,function,3,Semantic Similar,0.6365
+Storybook,function,4,Semantic Similar,0.4496
+Storybook,function,5,Semantic Similar,0.5097
+Storybook,function,6,Semantic Similar,0.2107
+Storybook,function,7,Semantic Similar,0.2106
+Storybook,function,8,Semantic Similar,0.4996
+Storybook,function,9,Semantic Similar,0.2348
+Storybook,function,10,Semantic Similar,0.6163
+Storybook,function,11,Semantic Similar,0.5804
+Storybook,function,12,Semantic Similar,0.6241
+Storybook,function,13,Semantic Similar,0.5845
+Storybook,function,14,Semantic Similar,0.3874
+Storybook,function,15,Semantic Similar,0.4674
+Storybook,function,16,Semantic Similar,0.2532
+Storybook,function,17,Semantic Similar,0.0824
+Storybook,function,18,Semantic Similar,0.5077
+Storybook,function,19,Semantic Similar,0.4603
+Storybook,function,20,Semantic Similar,0.0138
+Storybook,module,1,Semantic Similar,0.7842
+Storybook,module,2,Semantic Similar,0.7958
+Storybook,repo,1,Semantic Similar,0.6
+Storybook,function,1,METEOR,0.3285
+Storybook,function,2,METEOR,0.3326
+Storybook,function,3,METEOR,0.4916
+Storybook,function,4,METEOR,0.7421
+Storybook,function,5,METEOR,0.1181
+Storybook,function,6,METEOR,0.2783
+Storybook,function,7,METEOR,0.1536
+Storybook,function,8,METEOR,0.0774
+Storybook,function,9,METEOR,0.0654
+Storybook,function,10,METEOR,0.0259
+Storybook,function,11,METEOR,0.4532
+Storybook,function,12,METEOR,0.473
+Storybook,function,13,METEOR,0.3262
+Storybook,function,14,METEOR,0.2117
+Storybook,function,15,METEOR,0.1145
+Storybook,function,16,METEOR,0.3616
+Storybook,function,17,METEOR,0.1381
+Storybook,function,18,METEOR,0.5139
+Storybook,function,19,METEOR,0.6009
+Storybook,function,20,METEOR,0.5932
+Storybook,module,1,METEOR,0.2441
+Storybook,module,2,METEOR,0.2359
+Storybook,repo,1,METEOR,0.09
+Storybook,function,1,BLEU-4,0.2252
+Storybook,function,2,BLEU-4,0.1496
+Storybook,function,3,BLEU-4,0.277
+Storybook,function,4,BLEU-4,0.4283
+Storybook,function,5,BLEU-4,0.247
+Storybook,function,6,BLEU-4,0.13
+Storybook,function,7,BLEU-4,0.0303
+Storybook,function,8,BLEU-4,0.1425
+Storybook,function,9,BLEU-4,0.4381
+Storybook,function,10,BLEU-4,0.193
+Storybook,function,11,BLEU-4,0.6382
+Storybook,function,12,BLEU-4,0.4562
+Storybook,function,13,BLEU-4,0.7808
+Storybook,function,14,BLEU-4,0.3245
+Storybook,function,15,BLEU-4,0.1553
+Storybook,function,16,BLEU-4,0.5151
+Storybook,function,17,BLEU-4,0.0677
+Storybook,function,18,BLEU-4,0.1468
+Storybook,function,19,BLEU-4,0.3028
+Storybook,function,20,BLEU-4,0.5515
+Storybook,module,1,BLEU-4,0.0082
+Storybook,module,2,BLEU-4,0.0318
+Storybook,repo,1,BLEU-4,0.04
+Storybook,function,1,ROUGE_L,0.5896
+Storybook,function,2,ROUGE_L,0.1636
+Storybook,function,3,ROUGE_L,0.3938
+Storybook,function,4,ROUGE_L,0.4244
+Storybook,function,5,ROUGE_L,0.326
+Storybook,function,6,ROUGE_L,0.3977
+Storybook,function,7,ROUGE_L,0.2256
+Storybook,function,8,ROUGE_L,0.3743
+Storybook,function,9,ROUGE_L,0.2258
+Storybook,function,10,ROUGE_L,0.3537
+Storybook,function,11,ROUGE_L,0.1198
+Storybook,function,12,ROUGE_L,0.1136
+Storybook,function,13,ROUGE_L,0.387
+Storybook,function,14,ROUGE_L,0.0836
+Storybook,function,15,ROUGE_L,0.057
+Storybook,function,16,ROUGE_L,0.2915
+Storybook,function,17,ROUGE_L,0.4294
+Storybook,function,18,ROUGE_L,0.2074
+Storybook,function,19,ROUGE_L,0.3997
+Storybook,function,20,ROUGE_L,0.0364
+Storybook,module,1,ROUGE_L,0.1126
+Storybook,module,2,ROUGE_L,0.3274
+Storybook,repo,1,ROUGE_L,0.2
+Next.js,function,1,LLM_as_judge,0.7673
+Next.js,function,2,LLM_as_judge,0.7811
+Next.js,function,3,LLM_as_judge,0.6777
+Next.js,function,4,LLM_as_judge,0.9512
+Next.js,function,5,LLM_as_judge,0.8594
+Next.js,function,6,LLM_as_judge,0.7782
+Next.js,function,7,LLM_as_judge,0.5826
+Next.js,function,8,LLM_as_judge,0.5376
+Next.js,function,9,LLM_as_judge,0.629
+Next.js,function,10,LLM_as_judge,0.5204
+Next.js,function,11,LLM_as_judge,0.6207
+Next.js,function,12,LLM_as_judge,0.7982
+Next.js,function,13,LLM_as_judge,0.9028
+Next.js,function,14,LLM_as_judge,0.8571
+Next.js,function,15,LLM_as_judge,0.9454
+Next.js,function,16,LLM_as_judge,0.7903
+Next.js,function,17,LLM_as_judge,0.769
+Next.js,function,18,LLM_as_judge,0.5778
+Next.js,function,19,LLM_as_judge,0.756
+Next.js,function,20,LLM_as_judge,0.8982
+Next.js,module,1,LLM_as_judge,0.3102
+Next.js,module,2,LLM_as_judge,0.9498
+Next.js,repo,1,LLM_as_judge,0.75
+Next.js,function,1,Semantic Similar,0.8614
+Next.js,function,2,Semantic Similar,0.4317
+Next.js,function,3,Semantic Similar,0.1465
+Next.js,function,4,Semantic Similar,0.9147
+Next.js,function,5,Semantic Similar,0.3652
+Next.js,function,6,Semantic Similar,0.832
+Next.js,function,7,Semantic Similar,0.7629
+Next.js,function,8,Semantic Similar,0.9047
+Next.js,function,9,Semantic Similar,0.7603
+Next.js,function,10,Semantic Similar,0.5048
+Next.js,function,11,Semantic Similar,0.4416
+Next.js,function,12,Semantic Similar,0.8301
+Next.js,function,13,Semantic Similar,0.8436
+Next.js,function,14,Semantic Similar,0.7327
+Next.js,function,15,Semantic Similar,0.3274
+Next.js,function,16,Semantic Similar,0.9526
+Next.js,function,17,Semantic Similar,0.4911
+Next.js,function,18,Semantic Similar,0.6769
+Next.js,function,19,Semantic Similar,0.7498
+Next.js,function,20,Semantic Similar,0.8699
+Next.js,module,1,Semantic Similar,0.4146
+Next.js,module,2,Semantic Similar,0.9054
+Next.js,repo,1,Semantic Similar,0.42
+Next.js,function,1,METEOR,0.5866
+Next.js,function,2,METEOR,0.0804
+Next.js,function,3,METEOR,0.4965
+Next.js,function,4,METEOR,0.0821
+Next.js,function,5,METEOR,0.4924
+Next.js,function,6,METEOR,0.2404
+Next.js,function,7,METEOR,0.1398
+Next.js,function,8,METEOR,0.5525
+Next.js,function,9,METEOR,0.4724
+Next.js,function,10,METEOR,0.2775
+Next.js,function,11,METEOR,0.3846
+Next.js,function,12,METEOR,0.0232
+Next.js,function,13,METEOR,0.2692
+Next.js,function,14,METEOR,0.1351
+Next.js,function,15,METEOR,0.0233
+Next.js,function,16,METEOR,0.26
+Next.js,function,17,METEOR,0.0865
+Next.js,function,18,METEOR,0.4713
+Next.js,function,19,METEOR,0.1509
+Next.js,function,20,METEOR,0.3753
+Next.js,module,1,METEOR,0.2742
+Next.js,module,2,METEOR,0.3058
+Next.js,repo,1,METEOR,0.12
+Next.js,function,1,BLEU-4,0.0366
+Next.js,function,2,BLEU-4,0.5373
+Next.js,function,3,BLEU-4,0.7949
+Next.js,function,4,BLEU-4,0.4556
+Next.js,function,5,BLEU-4,0.2441
+Next.js,function,6,BLEU-4,0.3931
+Next.js,function,7,BLEU-4,0.2756
+Next.js,function,8,BLEU-4,0.3078
+Next.js,function,9,BLEU-4,0.4755
+Next.js,function,10,BLEU-4,0.1915
+Next.js,function,11,BLEU-4,0.5007
+Next.js,function,12,BLEU-4,0.1708
+Next.js,function,13,BLEU-4,0.9591
+Next.js,function,14,BLEU-4,0.0942
+Next.js,function,15,BLEU-4,0.0584
+Next.js,function,16,BLEU-4,0.1579
+Next.js,function,17,BLEU-4,0.0557
+Next.js,function,18,BLEU-4,0.0341
+Next.js,function,19,BLEU-4,0.048
+Next.js,function,20,BLEU-4,0.0091
+Next.js,module,1,BLEU-4,0.1473
+Next.js,module,2,BLEU-4,0.0727
+Next.js,repo,1,BLEU-4,0.03
+Next.js,function,1,ROUGE_L,0.3981
+Next.js,function,2,ROUGE_L,0.0555
+Next.js,function,3,ROUGE_L,0.3298
+Next.js,function,4,ROUGE_L,0.52
+Next.js,function,5,ROUGE_L,0.2323
+Next.js,function,6,ROUGE_L,0.0414
+Next.js,function,7,ROUGE_L,0.1828
+Next.js,function,8,ROUGE_L,0.5137
+Next.js,function,9,ROUGE_L,0.4109
+Next.js,function,10,ROUGE_L,0.2653
+Next.js,function,11,ROUGE_L,0.0467
+Next.js,function,12,ROUGE_L,0.4147
+Next.js,function,13,ROUGE_L,0.3821
+Next.js,function,14,ROUGE_L,0.5356
+Next.js,function,15,ROUGE_L,0.0581
+Next.js,function,16,ROUGE_L,0.2785
+Next.js,function,17,ROUGE_L,0.1291
+Next.js,function,18,ROUGE_L,0.1634
+Next.js,function,19,ROUGE_L,0.2394
+Next.js,function,20,ROUGE_L,0.4025
+Next.js,module,1,ROUGE_L,0.2214
+Next.js,module,2,ROUGE_L,0.2186
+Next.js,repo,1,ROUGE_L,0.08
+TypeScript,function,1,LLM_as_judge,0.5551
+TypeScript,function,2,LLM_as_judge,0.6412
+TypeScript,function,3,LLM_as_judge,0.6719
+TypeScript,function,4,LLM_as_judge,0.9826
+TypeScript,function,5,LLM_as_judge,0.6991
+TypeScript,function,6,LLM_as_judge,0.6787
+TypeScript,function,7,LLM_as_judge,0.735
+TypeScript,function,8,LLM_as_judge,0.6743
+TypeScript,function,9,LLM_as_judge,0.9019
+TypeScript,function,10,LLM_as_judge,0.5816
+TypeScript,function,11,LLM_as_judge,0.6729
+TypeScript,function,12,LLM_as_judge,0.7748
+TypeScript,function,13,LLM_as_judge,0.777
+TypeScript,function,14,LLM_as_judge,0.9912
+TypeScript,function,15,LLM_as_judge,0.5684
+TypeScript,function,16,LLM_as_judge,0.7093
+TypeScript,function,17,LLM_as_judge,0.9452
+TypeScript,function,18,LLM_as_judge,0.7712
+TypeScript,function,19,LLM_as_judge,0.8641
+TypeScript,function,20,LLM_as_judge,0.8043
+TypeScript,module,1,LLM_as_judge,0.152
+TypeScript,module,2,LLM_as_judge,0.808
+TypeScript,repo,1,LLM_as_judge,0.55
+TypeScript,function,1,Semantic Similar,0.8317
+TypeScript,function,2,Semantic Similar,0.3445
+TypeScript,function,3,Semantic Similar,0.9522
+TypeScript,function,4,Semantic Similar,0.998
+TypeScript,function,5,Semantic Similar,0.9007
+TypeScript,function,6,Semantic Similar,0.4349
+TypeScript,function,7,Semantic Similar,0.5239
+TypeScript,function,8,Semantic Similar,0.852
+TypeScript,function,9,Semantic Similar,0.9731
+TypeScript,function,10,Semantic Similar,0.8508
+TypeScript,function,11,Semantic Similar,0.8643
+TypeScript,function,12,Semantic Similar,0.4083
+TypeScript,function,13,Semantic Similar,0.9535
+TypeScript,function,14,Semantic Similar,0.6396
+TypeScript,function,15,Semantic Similar,0.345
+TypeScript,function,16,Semantic Similar,0.9232
+TypeScript,function,17,Semantic Similar,0.1055
+TypeScript,function,18,Semantic Similar,0.6365
+TypeScript,function,19,Semantic Similar,0.6083
+TypeScript,function,20,Semantic Similar,0.0538
+TypeScript,module,1,Semantic Similar,0.4934
+TypeScript,module,2,Semantic Similar,0.7866
+TypeScript,repo,1,Semantic Similar,0.62
+TypeScript,function,1,METEOR,0.4665
+TypeScript,function,2,METEOR,0.0624
+TypeScript,function,3,METEOR,0.0216
+TypeScript,function,4,METEOR,0.156
+TypeScript,function,5,METEOR,0.4745
+TypeScript,function,6,METEOR,0.1969
+TypeScript,function,7,METEOR,0.1675
+TypeScript,function,8,METEOR,0.2328
+TypeScript,function,9,METEOR,0.1068
+TypeScript,function,10,METEOR,0.0094
+TypeScript,function,11,METEOR,0.4452
+TypeScript,function,12,METEOR,0.147
+TypeScript,function,13,METEOR,0.1276
+TypeScript,function,14,METEOR,0.2937
+TypeScript,function,15,METEOR,0.1959
+TypeScript,function,16,METEOR,0.2632
+TypeScript,function,17,METEOR,0.1452
+TypeScript,function,18,METEOR,0.2293
+TypeScript,function,19,METEOR,0.1725
+TypeScript,function,20,METEOR,0.2858
+TypeScript,module,1,METEOR,0.2967
+TypeScript,module,2,METEOR,0.2833
+TypeScript,repo,1,METEOR,0.12
+TypeScript,function,1,BLEU-4,0.2521
+TypeScript,function,2,BLEU-4,0.0656
+TypeScript,function,3,BLEU-4,0.2107
+TypeScript,function,4,BLEU-4,0.0984
+TypeScript,function,5,BLEU-4,0.1938
+TypeScript,function,6,BLEU-4,0.1465
+TypeScript,function,7,BLEU-4,0.1556
+TypeScript,function,8,BLEU-4,0.1655
+TypeScript,function,9,BLEU-4,0.0402
+TypeScript,function,10,BLEU-4,0.2473
+TypeScript,function,11,BLEU-4,0.1518
+TypeScript,function,12,BLEU-4,0.1263
+TypeScript,function,13,BLEU-4,0.2155
+TypeScript,function,14,BLEU-4,0.013
+TypeScript,function,15,BLEU-4,0.2078
+TypeScript,function,16,BLEU-4,0.1263
+TypeScript,function,17,BLEU-4,0.0019
+TypeScript,function,18,BLEU-4,0.083
+TypeScript,function,19,BLEU-4,0.021
+TypeScript,function,20,BLEU-4,0.0776
+TypeScript,module,1,BLEU-4,0.0143
+TypeScript,module,2,BLEU-4,0.0057
+TypeScript,repo,1,BLEU-4,0.02
+TypeScript,function,1,ROUGE_L,0.0077
+TypeScript,function,2,ROUGE_L,0.671
+TypeScript,function,3,ROUGE_L,0.2583
+TypeScript,function,4,ROUGE_L,0.2714
+TypeScript,function,5,ROUGE_L,0.4075
+TypeScript,function,6,ROUGE_L,0.7347
+TypeScript,function,7,ROUGE_L,0.1169
+TypeScript,function,8,ROUGE_L,0.0553
+TypeScript,function,9,ROUGE_L,0.4535
+TypeScript,function,10,ROUGE_L,0.0131
+TypeScript,function,11,ROUGE_L,0.1667
+TypeScript,function,12,ROUGE_L,0.1599
+TypeScript,function,13,ROUGE_L,0.4274
+TypeScript,function,14,ROUGE_L,0.4764
+TypeScript,function,15,ROUGE_L,0.183
+TypeScript,function,16,ROUGE_L,0.2506
+TypeScript,function,17,ROUGE_L,0.248
+TypeScript,function,18,ROUGE_L,0.3121
+TypeScript,function,19,ROUGE_L,0.1029
+TypeScript,function,20,ROUGE_L,0.0836
+TypeScript,module,1,ROUGE_L,0.0872
+TypeScript,module,2,ROUGE_L,0.3128
+TypeScript,repo,1,ROUGE_L,0.14
+pnpm,function,1,LLM_as_judge,0.8763
+pnpm,function,2,LLM_as_judge,0.786
+pnpm,function,3,LLM_as_judge,0.8075
+pnpm,function,4,LLM_as_judge,0.7959
+pnpm,function,5,LLM_as_judge,0.883
+pnpm,function,6,LLM_as_judge,0.8524
+pnpm,function,7,LLM_as_judge,0.994
+pnpm,function,8,LLM_as_judge,0.8401
+pnpm,function,9,LLM_as_judge,0.9191
+pnpm,function,10,LLM_as_judge,0.9642
+pnpm,function,11,LLM_as_judge,0.879
+pnpm,function,12,LLM_as_judge,0.926
+pnpm,function,13,LLM_as_judge,0.8318
+pnpm,function,14,LLM_as_judge,0.9549
+pnpm,function,15,LLM_as_judge,0.7854
+pnpm,function,16,LLM_as_judge,0.9348
+pnpm,function,17,LLM_as_judge,0.9295
+pnpm,module,1,LLM_as_judge,0.5904
+pnpm,module,2,LLM_as_judge,0.7096
+pnpm,repo,1,LLM_as_judge,0.65
+pnpm,function,1,Semantic Similar,0.6969
+pnpm,function,2,Semantic Similar,0.6544
+pnpm,function,3,Semantic Similar,0.9417
+pnpm,function,4,Semantic Similar,0.7078
+pnpm,function,5,Semantic Similar,0.6397
+pnpm,function,6,Semantic Similar,0.6341
+pnpm,function,7,Semantic Similar,0.8821
+pnpm,function,8,Semantic Similar,0.6656
+pnpm,function,9,Semantic Similar,0.9356
+pnpm,function,10,Semantic Similar,0.9367
+pnpm,function,11,Semantic Similar,0.8013
+pnpm,function,12,Semantic Similar,0.8584
+pnpm,function,13,Semantic Similar,0.9446
+pnpm,function,14,Semantic Similar,0.7284
+pnpm,function,15,Semantic Similar,0.9618
+pnpm,function,16,Semantic Similar,0.9419
+pnpm,function,17,Semantic Similar,0.6691
+pnpm,module,1,Semantic Similar,0.6917
+pnpm,module,2,Semantic Similar,0.6483
+pnpm,repo,1,Semantic Similar,0.66
+pnpm,function,1,METEOR,0.9325
+pnpm,function,2,METEOR,0.5359
+pnpm,function,3,METEOR,0.6004
+pnpm,function,4,METEOR,0.1685
+pnpm,function,5,METEOR,0.2418
+pnpm,function,6,METEOR,0.0138
+pnpm,function,7,METEOR,0.0162
+pnpm,function,8,METEOR,0.2804
+pnpm,function,9,METEOR,0.3686
+pnpm,function,10,METEOR,0.0207
+pnpm,function,11,METEOR,0.1483
+pnpm,function,12,METEOR,0.6156
+pnpm,function,13,METEOR,0.4454
+pnpm,function,14,METEOR,0.4093
+pnpm,function,15,METEOR,0.0894
+pnpm,function,16,METEOR,0.1072
+pnpm,function,17,METEOR,0.446
+pnpm,module,1,METEOR,0.365
+pnpm,module,2,METEOR,0.275
+pnpm,repo,1,METEOR,0.12
+pnpm,function,1,BLEU-4,0.0753
+pnpm,function,2,BLEU-4,0.0155
+pnpm,function,3,BLEU-4,0.0365
+pnpm,function,4,BLEU-4,0.4151
+pnpm,function,5,BLEU-4,0.049
+pnpm,function,6,BLEU-4,0.0563
+pnpm,function,7,BLEU-4,0.0002
+pnpm,function,8,BLEU-4,0.0244
+pnpm,function,9,BLEU-4,0.0494
+pnpm,function,10,BLEU-4,0.078
+pnpm,function,11,BLEU-4,0.0739
+pnpm,function,12,BLEU-4,0.079
+pnpm,function,13,BLEU-4,0.0014
+pnpm,function,14,BLEU-4,0.2516
+pnpm,function,15,BLEU-4,0.2105
+pnpm,function,16,BLEU-4,0.0494
+pnpm,function,17,BLEU-4,0.0643
+pnpm,module,1,BLEU-4,0.0439
+pnpm,module,2,BLEU-4,0.0961
+pnpm,repo,1,BLEU-4,0.02
+pnpm,function,1,ROUGE_L,0.287
+pnpm,function,2,ROUGE_L,0.3888
+pnpm,function,3,ROUGE_L,0.2644
+pnpm,function,4,ROUGE_L,0.2468
+pnpm,function,5,ROUGE_L,0.2599
+pnpm,function,6,ROUGE_L,0.2542
+pnpm,function,7,ROUGE_L,0.335
+pnpm,function,8,ROUGE_L,0.0853
+pnpm,function,9,ROUGE_L,0.4775
+pnpm,function,10,ROUGE_L,0.372
+pnpm,function,11,ROUGE_L,0.5311
+pnpm,function,12,ROUGE_L,0.0093
+pnpm,function,13,ROUGE_L,0.4322
+pnpm,function,14,ROUGE_L,0.0888
+pnpm,function,15,ROUGE_L,0.2712
+pnpm,function,16,ROUGE_L,0.0882
+pnpm,function,17,ROUGE_L,0.0282
+pnpm,module,1,ROUGE_L,0.2452
+pnpm,module,2,ROUGE_L,0.1548
+pnpm,repo,1,ROUGE_L,0.12

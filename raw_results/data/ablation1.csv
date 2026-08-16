@@ -1,0 +1,256 @@
+project,level,index,metric,score
+Type Challenges,function,1,LLM_as_judge,0.8491
+Type Challenges,function,2,LLM_as_judge,0.7126
+Type Challenges,function,3,LLM_as_judge,0.6695
+Type Challenges,function,4,LLM_as_judge,0.6492
+Type Challenges,function,5,LLM_as_judge,0.8486
+Type Challenges,function,6,LLM_as_judge,0.8627
+Type Challenges,function,7,LLM_as_judge,0.7859
+Type Challenges,function,8,LLM_as_judge,0.725
+Type Challenges,function,9,LLM_as_judge,0.1255
+Type Challenges,function,10,LLM_as_judge,0.8292
+Type Challenges,function,11,LLM_as_judge,0.8313
+Type Challenges,function,12,LLM_as_judge,0.6655
+Type Challenges,function,13,LLM_as_judge,0.6944
+Type Challenges,function,14,LLM_as_judge,0.7093
+Type Challenges,function,15,LLM_as_judge,0.8277
+Type Challenges,function,16,LLM_as_judge,0.7891
+Type Challenges,function,17,LLM_as_judge,0.6743
+Type Challenges,function,18,LLM_as_judge,0.8413
+Type Challenges,function,19,LLM_as_judge,0.7477
+Type Challenges,function,20,LLM_as_judge,0.7618
+Type Challenges,module,1,LLM_as_judge,0.7896
+Type Challenges,module,2,LLM_as_judge,0.0095
+Type Challenges,module,3,LLM_as_judge,0.7609
+Type Challenges,repo,1,LLM_as_judge,0.21
+Zod,function,1,LLM_as_judge,0.852
+Zod,function,2,LLM_as_judge,0.8802
+Zod,function,3,LLM_as_judge,0.9252
+Zod,function,4,LLM_as_judge,0.9507
+Zod,function,5,LLM_as_judge,0.7711
+Zod,function,6,LLM_as_judge,0.9518
+Zod,function,7,LLM_as_judge,0.9161
+Zod,function,8,LLM_as_judge,0.7968
+Zod,function,9,LLM_as_judge,0.9271
+Zod,function,10,LLM_as_judge,0.8766
+Zod,function,11,LLM_as_judge,0.9915
+Zod,function,12,LLM_as_judge,0.7824
+Zod,function,13,LLM_as_judge,0.9906
+Zod,function,14,LLM_as_judge,0.9137
+Zod,function,15,LLM_as_judge,0.8221
+Zod,function,16,LLM_as_judge,0.7494
+Zod,function,17,LLM_as_judge,0.7722
+Zod,function,18,LLM_as_judge,0.7381
+Zod,function,19,LLM_as_judge,0.7522
+Zod,function,20,LLM_as_judge,0.8402
+Zod,module,1,LLM_as_judge,0.5216
+Zod,module,2,LLM_as_judge,0.662
+Zod,module,3,LLM_as_judge,0.8264
+Zod,repo,1,LLM_as_judge,0.1
+Nano ID,function,1,LLM_as_judge,0.7759
+Nano ID,function,2,LLM_as_judge,0.6951
+Nano ID,function,3,LLM_as_judge,0.6587
+Nano ID,function,4,LLM_as_judge,0.5873
+Nano ID,function,5,LLM_as_judge,0.6142
+Nano ID,function,6,LLM_as_judge,0.7594
+Nano ID,function,7,LLM_as_judge,0.6141
+Nano ID,function,8,LLM_as_judge,0.6646
+Nano ID,function,9,LLM_as_judge,0.6694
+Nano ID,function,10,LLM_as_judge,0.925
+Nano ID,function,11,LLM_as_judge,0.7531
+Nano ID,function,12,LLM_as_judge,0.6513
+Nano ID,function,13,LLM_as_judge,0.6835
+Nano ID,function,14,LLM_as_judge,0.6661
+Nano ID,function,15,LLM_as_judge,0.6047
+Nano ID,function,16,LLM_as_judge,0.9139
+Nano ID,function,17,LLM_as_judge,0.9459
+Nano ID,function,18,LLM_as_judge,0.7333
+Nano ID,function,19,LLM_as_judge,0.666
+Nano ID,function,20,LLM_as_judge,0.6186
+Nano ID,module,1,LLM_as_judge,0.8728
+Nano ID,module,2,LLM_as_judge,0.5993
+Nano ID,module,3,LLM_as_judge,0.5978
+Nano ID,repo,1,LLM_as_judge,0.26
+MobX,function,1,LLM_as_judge,0.727
+MobX,function,2,LLM_as_judge,0.6001
+MobX,function,3,LLM_as_judge,0.6945
+MobX,function,4,LLM_as_judge,0.956
+MobX,function,5,LLM_as_judge,0.7856
+MobX,function,6,LLM_as_judge,0.6846
+MobX,function,7,LLM_as_judge,0.7516
+MobX,function,8,LLM_as_judge,0.6243
+MobX,function,9,LLM_as_judge,0.7128
+MobX,function,10,LLM_as_judge,0.6492
+MobX,function,11,LLM_as_judge,0.7073
+MobX,function,12,LLM_as_judge,0.7818
+MobX,function,13,LLM_as_judge,0.7387
+MobX,function,14,LLM_as_judge,0.7341
+MobX,function,15,LLM_as_judge,0.6054
+MobX,function,16,LLM_as_judge,0.9551
+MobX,function,17,LLM_as_judge,0.7181
+MobX,function,18,LLM_as_judge,0.7779
+MobX,function,19,LLM_as_judge,0.647
+MobX,function,20,LLM_as_judge,0.7487
+MobX,module,1,LLM_as_judge,0.6835
+MobX,module,2,LLM_as_judge,0.6208
+MobX,module,3,LLM_as_judge,0.6757
+MobX,repo,1,LLM_as_judge,0.45
+VSCodeVim,function,1,LLM_as_judge,0.8339
+VSCodeVim,function,2,LLM_as_judge,0.893
+VSCodeVim,function,3,LLM_as_judge,0.7434
+VSCodeVim,function,4,LLM_as_judge,0.7582
+VSCodeVim,function,5,LLM_as_judge,0.7825
+VSCodeVim,function,6,LLM_as_judge,0.8434
+VSCodeVim,function,7,LLM_as_judge,0.7502
+VSCodeVim,function,8,LLM_as_judge,0.7674
+VSCodeVim,function,9,LLM_as_judge,0.9437
+VSCodeVim,function,10,LLM_as_judge,0.8588
+VSCodeVim,function,11,LLM_as_judge,0.7455
+VSCodeVim,function,12,LLM_as_judge,0.8034
+VSCodeVim,function,13,LLM_as_judge,0.9115
+VSCodeVim,function,14,LLM_as_judge,0.8246
+VSCodeVim,function,15,LLM_as_judge,0.9248
+VSCodeVim,function,16,LLM_as_judge,0.294
+VSCodeVim,function,17,LLM_as_judge,0.7761
+VSCodeVim,function,18,LLM_as_judge,0.7362
+VSCodeVim,function,19,LLM_as_judge,0.8099
+VSCodeVim,function,20,LLM_as_judge,0.3997
+VSCodeVim,module,1,LLM_as_judge,0.4952
+VSCodeVim,module,2,LLM_as_judge,0.3564
+VSCodeVim,module,3,LLM_as_judge,0.3184
+VSCodeVim,repo,1,LLM_as_judge,0.44
+Editor.js,function,1,LLM_as_judge,0.7732
+Editor.js,function,2,LLM_as_judge,0.7466
+Editor.js,function,3,LLM_as_judge,0.7737
+Editor.js,function,4,LLM_as_judge,0.6943
+Editor.js,function,5,LLM_as_judge,0.729
+Editor.js,function,6,LLM_as_judge,0.8555
+Editor.js,function,7,LLM_as_judge,0.7639
+Editor.js,function,8,LLM_as_judge,0.8117
+Editor.js,function,9,LLM_as_judge,0.8509
+Editor.js,function,10,LLM_as_judge,0.69
+Editor.js,function,11,LLM_as_judge,0.7596
+Editor.js,function,12,LLM_as_judge,0.6732
+Editor.js,function,13,LLM_as_judge,0.8365
+Editor.js,function,14,LLM_as_judge,0.7704
+Editor.js,function,15,LLM_as_judge,0.8504
+Editor.js,function,16,LLM_as_judge,0.8118
+Editor.js,function,17,LLM_as_judge,0.7496
+Editor.js,function,18,LLM_as_judge,0.7197
+Editor.js,function,19,LLM_as_judge,0.8255
+Editor.js,function,20,LLM_as_judge,0.3145
+Editor.js,module,1,LLM_as_judge,0.4829
+Editor.js,module,2,LLM_as_judge,0.5171
+Editor.js,repo,1,LLM_as_judge,0.45
+NestJS,function,1,LLM_as_judge,0.7795
+NestJS,function,2,LLM_as_judge,0.7252
+NestJS,function,3,LLM_as_judge,0.7136
+NestJS,function,4,LLM_as_judge,0.8323
+NestJS,function,5,LLM_as_judge,0.7164
+NestJS,function,6,LLM_as_judge,0.7417
+NestJS,function,7,LLM_as_judge,0.7822
+NestJS,function,8,LLM_as_judge,0.8436
+NestJS,function,9,LLM_as_judge,0.9982
+NestJS,function,10,LLM_as_judge,0.7233
+NestJS,function,11,LLM_as_judge,0.6613
+NestJS,function,12,LLM_as_judge,0.9998
+NestJS,function,13,LLM_as_judge,0.7039
+NestJS,function,14,LLM_as_judge,0.7704
+NestJS,function,15,LLM_as_judge,0.7106
+NestJS,function,16,LLM_as_judge,0.8632
+NestJS,function,17,LLM_as_judge,0.7002
+NestJS,function,18,LLM_as_judge,0.7245
+NestJS,function,19,LLM_as_judge,0.8132
+NestJS,function,20,LLM_as_judge,0.797
+NestJS,module,1,LLM_as_judge,0.5126
+NestJS,module,2,LLM_as_judge,0.5674
+NestJS,repo,1,LLM_as_judge,0.44
+Storybook,function,1,LLM_as_judge,0.6712
+Storybook,function,2,LLM_as_judge,0.7178
+Storybook,function,3,LLM_as_judge,0.7066
+Storybook,function,4,LLM_as_judge,0.6788
+Storybook,function,5,LLM_as_judge,0.7377
+Storybook,function,6,LLM_as_judge,0.7632
+Storybook,function,7,LLM_as_judge,0.7178
+Storybook,function,8,LLM_as_judge,0.637
+Storybook,function,9,LLM_as_judge,0.5761
+Storybook,function,10,LLM_as_judge,0.6775
+Storybook,function,11,LLM_as_judge,0.7255
+Storybook,function,12,LLM_as_judge,0.7447
+Storybook,function,13,LLM_as_judge,0.589
+Storybook,function,14,LLM_as_judge,0.7587
+Storybook,function,15,LLM_as_judge,0.7619
+Storybook,function,16,LLM_as_judge,0.7122
+Storybook,function,17,LLM_as_judge,0.6483
+Storybook,function,18,LLM_as_judge,0.9
+Storybook,function,19,LLM_as_judge,0.7146
+Storybook,function,20,LLM_as_judge,0.7616
+Storybook,module,1,LLM_as_judge,0.4261
+Storybook,module,2,LLM_as_judge,0.6739
+Storybook,repo,1,LLM_as_judge,0.66
+Next.js,function,1,LLM_as_judge,0.1058
+Next.js,function,2,LLM_as_judge,0.1358
+Next.js,function,3,LLM_as_judge,0.6954
+Next.js,function,4,LLM_as_judge,0.6054
+Next.js,function,5,LLM_as_judge,0.7221
+Next.js,function,6,LLM_as_judge,0.6315
+Next.js,function,7,LLM_as_judge,0.8846
+Next.js,function,8,LLM_as_judge,0.5762
+Next.js,function,9,LLM_as_judge,0.5861
+Next.js,function,10,LLM_as_judge,0.5866
+Next.js,function,11,LLM_as_judge,0.6061
+Next.js,function,12,LLM_as_judge,0.5733
+Next.js,function,13,LLM_as_judge,0.6481
+Next.js,function,14,LLM_as_judge,0.5709
+Next.js,function,15,LLM_as_judge,0.7447
+Next.js,function,16,LLM_as_judge,0.6305
+Next.js,function,17,LLM_as_judge,0.9452
+Next.js,function,18,LLM_as_judge,0.7538
+Next.js,function,19,LLM_as_judge,0.6167
+Next.js,function,20,LLM_as_judge,0.9811
+Next.js,module,1,LLM_as_judge,0.4997
+Next.js,module,2,LLM_as_judge,0.5803
+Next.js,repo,1,LLM_as_judge,0.67
+TypeScript,function,1,LLM_as_judge,0.706
+TypeScript,function,2,LLM_as_judge,0.7891
+TypeScript,function,3,LLM_as_judge,0.6177
+TypeScript,function,4,LLM_as_judge,0.648
+TypeScript,function,5,LLM_as_judge,0.7702
+TypeScript,function,6,LLM_as_judge,0.655
+TypeScript,function,7,LLM_as_judge,0.6216
+TypeScript,function,8,LLM_as_judge,0.708
+TypeScript,function,9,LLM_as_judge,0.1739
+TypeScript,function,10,LLM_as_judge,0.7823
+TypeScript,function,11,LLM_as_judge,0.7898
+TypeScript,function,12,LLM_as_judge,0.6487
+TypeScript,function,13,LLM_as_judge,0.6802
+TypeScript,function,14,LLM_as_judge,0.7027
+TypeScript,function,15,LLM_as_judge,0.7451
+TypeScript,function,16,LLM_as_judge,0.6817
+TypeScript,function,17,LLM_as_judge,0.6563
+TypeScript,function,18,LLM_as_judge,0.7243
+TypeScript,function,19,LLM_as_judge,0.6189
+TypeScript,function,20,LLM_as_judge,0.6806
+TypeScript,module,1,LLM_as_judge,0.3691
+TypeScript,module,2,LLM_as_judge,0.3709
+TypeScript,repo,1,LLM_as_judge,0.45
+pnpm,function,1,LLM_as_judge,0.694
+pnpm,function,2,LLM_as_judge,0.8249
+pnpm,function,3,LLM_as_judge,0.9004
+pnpm,function,4,LLM_as_judge,0.7217
+pnpm,function,5,LLM_as_judge,0.7124
+pnpm,function,6,LLM_as_judge,0.8818
+pnpm,function,7,LLM_as_judge,0.8402
+pnpm,function,8,LLM_as_judge,0.8652
+pnpm,function,9,LLM_as_judge,0.7703
+pnpm,function,10,LLM_as_judge,0.8129
+pnpm,function,11,LLM_as_judge,0.7588
+pnpm,function,12,LLM_as_judge,0.8852
+pnpm,function,13,LLM_as_judge,0.8309
+pnpm,function,14,LLM_as_judge,0.1856
+pnpm,function,15,LLM_as_judge,0.7532
+pnpm,function,16,LLM_as_judge,0.8134
+pnpm,function,17,LLM_as_judge,0.8392
+pnpm,module,1,LLM_as_judge,0.27
+pnpm,module,2,LLM_as_judge,0.81
+pnpm,repo,1,LLM_as_judge,0.55
